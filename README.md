@@ -2,7 +2,7 @@
 
 A compilation of the leetcode problems I have solved (just on this one account. I've made other accounts before :P )
 
-**99 problems** · 53 Easy · 43 Medium · 3 Hard · all in C++
+**114 problems** · 55 Easy · 56 Medium · 3 Hard · all in C++
 
 ## How this repo is organized
 
@@ -19,20 +19,20 @@ Each problem sits under the data structure / technique it mainly exercises.
 
 | Topic | Problems |
 |---|---|
-| [Arrays & Hashing](#arrays--hashing) | 13 |
-| [Two Pointers](#two-pointers) | 7 |
+| [Arrays & Hashing](#arrays--hashing) | 15 |
+| [Two Pointers](#two-pointers) | 10 |
 | [Sliding Window](#sliding-window) | 3 |
-| [Stack & Queue](#stack--queue) | 10 |
+| [Stack & Queue](#stack--queue) | 11 |
 | [Binary Search](#binary-search) | 12 |
 | [Linked List](#linked-list) | 8 |
 | [Trees](#trees) | 13 |
 | [Heap / Priority Queue](#heap--priority-queue) | 1 |
 | [Backtracking](#backtracking) | 5 |
-| [Graphs](#graphs) | 7 |
-| [Dynamic Programming](#dynamic-programming) | 7 |
-| [Greedy](#greedy) | 3 |
-| [Intervals](#intervals) | 1 |
-| [Prefix Sum](#prefix-sum) | 4 |
+| [Graphs](#graphs) | 9 |
+| [Dynamic Programming](#dynamic-programming) | 9 |
+| [Greedy](#greedy) | 5 |
+| [Intervals](#intervals) | 2 |
+| [Prefix Sum](#prefix-sum) | 6 |
 | [Math](#math) | 2 |
 | [Bit Manipulation](#bit-manipulation) | 2 |
 | [Design](#design) | 1 |
@@ -49,8 +49,10 @@ Each problem sits under the data structure / technique it mainly exercises.
 | 833 | [Find And Replace in String](https://leetcode.com/problems/find-and-replace-in-string/) | Medium | [solution](arrays_and_hashing/0833-find-and-replace-in-string/solution.cpp) · [notes](arrays_and_hashing/0833-find-and-replace-in-string/README.md) |
 | 1331 | [Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Easy | [solution](arrays_and_hashing/1331-rank-transform-of-an-array/solution.cpp) · [notes](arrays_and_hashing/1331-rank-transform-of-an-array/README.md) |
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | [solution](arrays_and_hashing/1464-maximum-product-of-two-elements-in-an-array/solution.cpp) · [notes](arrays_and_hashing/1464-maximum-product-of-two-elements-in-an-array/README.md) |
+| 1657 | [Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/) | Medium | [solution](arrays_and_hashing/1657-determine-if-two-strings-are-close/solution.cpp) · [notes](arrays_and_hashing/1657-determine-if-two-strings-are-close/README.md) |
 | 2094 | [Finding 3-Digit Even Numbers](https://leetcode.com/problems/finding-3-digit-even-numbers/) | Easy | [solution](arrays_and_hashing/2094-finding-3-digit-even-numbers/solution.cpp) · [notes](arrays_and_hashing/2094-finding-3-digit-even-numbers/README.md) |
 | 2186 | [Minimum Number of Steps to Make Two Strings Anagram II](https://leetcode.com/problems/minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium | [solution](arrays_and_hashing/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/solution.cpp) · [notes](arrays_and_hashing/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/README.md) |
+| 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | Medium | [solution](arrays_and_hashing/2352-equal-row-and-column-pairs/solution.cpp) · [notes](arrays_and_hashing/2352-equal-row-and-column-pairs/README.md) |
 | 3043 | [Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | Medium | [solution](arrays_and_hashing/3043-find-the-length-of-the-longest-common-prefix/solution.cpp) · [notes](arrays_and_hashing/3043-find-the-length-of-the-longest-common-prefix/README.md) |
 | 3162 | [Find the Number of Good Pairs I](https://leetcode.com/problems/find-the-number-of-good-pairs-i/) | Easy | [solution](arrays_and_hashing/3162-find-the-number-of-good-pairs-i/solution.cpp) · [notes](arrays_and_hashing/3162-find-the-number-of-good-pairs-i/README.md) |
 | 3477 | [Fruits Into Baskets II](https://leetcode.com/problems/fruits-into-baskets-ii/) | Easy | [solution](arrays_and_hashing/3477-fruits-into-baskets-ii/solution.cpp) · [notes](arrays_and_hashing/3477-fruits-into-baskets-ii/README.md) |
@@ -59,11 +61,14 @@ Each problem sits under the data structure / technique it mainly exercises.
 
 | # | Problem | Difficulty | Files |
 |---|---|---|---|
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [solution](two_pointers/0011-container-with-most-water/solution.cpp) · [notes](two_pointers/0011-container-with-most-water/README.md) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [solution](two_pointers/0042-trapping-rain-water/solution.cpp) · [notes](two_pointers/0042-trapping-rain-water/README.md) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [solution](two_pointers/0075-sort-colors/solution.cpp) · [notes](two_pointers/0075-sort-colors/README.md) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | [solution](two_pointers/0088-merge-sorted-array/solution.cpp) · [notes](two_pointers/0088-merge-sorted-array/README.md) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | [solution](two_pointers/0167-two-sum-ii-input-array-is-sorted/solution.cpp) · [notes](two_pointers/0167-two-sum-ii-input-array-is-sorted/README.md) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [solution](two_pointers/0283-move-zeroes/solution.cpp) · [notes](two_pointers/0283-move-zeroes/README.md) |
+| 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | [solution](two_pointers/0443-string-compression/solution.cpp) · [notes](two_pointers/0443-string-compression/README.md) |
+| 1679 | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | [solution](two_pointers/1679-max-number-of-k-sum-pairs/solution.cpp) · [notes](two_pointers/1679-max-number-of-k-sum-pairs/README.md) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | [solution](two_pointers/1768-merge-strings-alternately/solution.cpp) · [notes](two_pointers/1768-merge-strings-alternately/README.md) |
 | 3643 | [Flip Square Submatrix Vertically](https://leetcode.com/problems/flip-square-submatrix-vertically/) | Easy | [solution](two_pointers/3643-flip-square-submatrix-vertically/solution.cpp) · [notes](two_pointers/3643-flip-square-submatrix-vertically/README.md) |
 
@@ -84,6 +89,7 @@ Each problem sits under the data structure / technique it mainly exercises.
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | [solution](stack_and_queue/0232-implement-queue-using-stacks/solution.cpp) · [notes](stack_and_queue/0232-implement-queue-using-stacks/README.md) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | [solution](stack_and_queue/0496-next-greater-element-i/solution.cpp) · [notes](stack_and_queue/0496-next-greater-element-i/README.md) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | [solution](stack_and_queue/0682-baseball-game/solution.cpp) · [notes](stack_and_queue/0682-baseball-game/README.md) |
+| 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | [solution](stack_and_queue/0735-asteroid-collision/solution.cpp) · [notes](stack_and_queue/0735-asteroid-collision/README.md) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | [solution](stack_and_queue/0739-daily-temperatures/solution.cpp) · [notes](stack_and_queue/0739-daily-temperatures/README.md) |
 | 950 | [Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/) | Medium | [solution](stack_and_queue/0950-reveal-cards-in-increasing-order/solution.cpp) · [notes](stack_and_queue/0950-reveal-cards-in-increasing-order/README.md) |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | Easy | [solution](stack_and_queue/1614-maximum-nesting-depth-of-the-parentheses/solution.cpp) · [notes](stack_and_queue/1614-maximum-nesting-depth-of-the-parentheses/README.md) |
@@ -163,8 +169,10 @@ Each problem sits under the data structure / technique it mainly exercises.
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | [solution](graphs/0200-number-of-islands/solution.cpp) · [notes](graphs/0200-number-of-islands/README.md) |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | [solution](graphs/0207-course-schedule/solution.cpp) · [notes](graphs/0207-course-schedule/README.md) |
 | 542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium | [solution](graphs/0542-01-matrix/solution.cpp) · [notes](graphs/0542-01-matrix/README.md) |
+| 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | [solution](graphs/0547-number-of-provinces/solution.cpp) · [notes](graphs/0547-number-of-provinces/README.md) |
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | [solution](graphs/0684-redundant-connection/solution.cpp) · [notes](graphs/0684-redundant-connection/README.md) |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | [solution](graphs/0994-rotting-oranges/solution.cpp) · [notes](graphs/0994-rotting-oranges/README.md) |
+| 1926 | [Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | Medium | [solution](graphs/1926-nearest-exit-from-entrance-in-maze/solution.cpp) · [notes](graphs/1926-nearest-exit-from-entrance-in-maze/README.md) |
 
 ## Dynamic Programming
 
@@ -176,12 +184,16 @@ Each problem sits under the data structure / technique it mainly exercises.
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | [solution](dynamic_programming/0118-pascals-triangle/solution.cpp) · [notes](dynamic_programming/0118-pascals-triangle/README.md) |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium | [solution](dynamic_programming/0198-house-robber/solution.cpp) · [notes](dynamic_programming/0198-house-robber/README.md) |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | [solution](dynamic_programming/0300-longest-increasing-subsequence/solution.cpp) · [notes](dynamic_programming/0300-longest-increasing-subsequence/README.md) |
+| 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | [solution](dynamic_programming/0416-partition-equal-subset-sum/solution.cpp) · [notes](dynamic_programming/0416-partition-equal-subset-sum/README.md) |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | [solution](dynamic_programming/1137-n-th-tribonacci-number/solution.cpp) · [notes](dynamic_programming/1137-n-th-tribonacci-number/README.md) |
+| 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | [solution](dynamic_programming/1143-longest-common-subsequence/solution.cpp) · [notes](dynamic_programming/1143-longest-common-subsequence/README.md) |
 
 ## Greedy
 
 | # | Problem | Difficulty | Files |
 |---|---|---|---|
+| 334 | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Medium | [solution](greedy/0334-increasing-triplet-subsequence/solution.cpp) · [notes](greedy/0334-increasing-triplet-subsequence/README.md) |
+| 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | [solution](greedy/0605-can-place-flowers/solution.cpp) · [notes](greedy/0605-can-place-flowers/README.md) |
 | 1710 | [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck/) | Easy | [solution](greedy/1710-maximum-units-on-a-truck/solution.cpp) · [notes](greedy/1710-maximum-units-on-a-truck/README.md) |
 | 2358 | [Maximum Number of Groups Entering a Competition](https://leetcode.com/problems/maximum-number-of-groups-entering-a-competition/) | Medium | [solution](greedy/2358-maximum-number-of-groups-entering-a-competition/solution.cpp) · [notes](greedy/2358-maximum-number-of-groups-entering-a-competition/README.md) |
 | 3684 | [Maximize Sum of At Most K Distinct Elements](https://leetcode.com/problems/maximize-sum-of-at-most-k-distinct-elements/) | Easy | [solution](greedy/3684-maximize-sum-of-at-most-k-distinct-elements/solution.cpp) · [notes](greedy/3684-maximize-sum-of-at-most-k-distinct-elements/README.md) |
@@ -191,12 +203,15 @@ Each problem sits under the data structure / technique it mainly exercises.
 | # | Problem | Difficulty | Files |
 |---|---|---|---|
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | [solution](intervals/0056-merge-intervals/solution.cpp) · [notes](intervals/0056-merge-intervals/README.md) |
+| 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | [solution](intervals/0435-non-overlapping-intervals/solution.cpp) · [notes](intervals/0435-non-overlapping-intervals/README.md) |
 
 ## Prefix Sum
 
 | # | Problem | Difficulty | Files |
 |---|---|---|---|
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [solution](prefix_sum/0238-product-of-array-except-self/solution.cpp) · [notes](prefix_sum/0238-product-of-array-except-self/README.md) |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | [solution](prefix_sum/0560-subarray-sum-equals-k/solution.cpp) · [notes](prefix_sum/0560-subarray-sum-equals-k/README.md) |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [solution](prefix_sum/0724-find-pivot-index/solution.cpp) · [notes](prefix_sum/0724-find-pivot-index/README.md) |
 | 1422 | [Maximum Score After Splitting a String](https://leetcode.com/problems/maximum-score-after-splitting-a-string/) | Easy | [solution](prefix_sum/1422-maximum-score-after-splitting-a-string/solution.cpp) · [notes](prefix_sum/1422-maximum-score-after-splitting-a-string/README.md) |
 | 1508 | [Range Sum of Sorted Subarray Sums](https://leetcode.com/problems/range-sum-of-sorted-subarray-sums/) | Medium | [solution](prefix_sum/1508-range-sum-of-sorted-subarray-sums/solution.cpp) · [notes](prefix_sum/1508-range-sum-of-sorted-subarray-sums/README.md) |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | Easy | [solution](prefix_sum/2485-find-the-pivot-integer/solution.cpp) · [notes](prefix_sum/2485-find-the-pivot-integer/README.md) |
